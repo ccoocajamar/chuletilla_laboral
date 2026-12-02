@@ -32,6 +32,12 @@
 #permisos .pv-body a,#permisos .pv-sources a{text-decoration:underline;text-underline-offset:.16em}
 #permisos .pv-sources{margin-top:1rem}
 @media(max-width:680px){#permisos .pv-grid{grid-template-columns:minmax(0,1fr);gap:.75rem}}
+#permisos .pv-fixed{grid-column:1/-1}
+@media(min-width:681px){
+  #permisos .pv-fixed .pv-rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem 1.4rem}
+  #permisos .pv-fixed .pv-rows>div+div{margin-top:0}
+  #permisos .pv-fixed .pv-rows>div:nth-child(2){border-top:0;padding-top:0}
+}
 @media print{#permisos .pv-card{break-inside:avoid}#permisos details:not([open])>*:not(summary){display:block}#permisos details::details-content{content-visibility:visible}}
 </style>
 </head>
@@ -477,7 +483,11 @@
 <div><dt>Embarazo · hasta el 50 % de reducción</dt><dd>Desde el 8.º mes, con el 100 % del salario. Consulta los requisitos en el <a href="https://www.ccoo-servicios.es/archivos/cajamar/DOSSIER%20nacimiento%2C%20acogida%20y%20adopci%C3%B3n%20010126.pdf">dossier de CCOO Cajamar</a>.</dd></div>
 <div><dt>Lactancia · hasta los 12 meses de edad</dt><dd>1 h al día, acumulable. Derecho individual e intransferible. En Cajamar, la acumulación se disfruta justo después del permiso por nacimiento y hasta los 12 meses de edad.</dd></div>
 </dl>
-<details class="pv-details"><summary>Excedencias, flexibilidad y otras medidas</summary>
+</div>
+</article>
+<article class="table-card pv-card pv-fixed" id="excedencias-cajamar">
+<h3 class="table-title purple">Excedencias, flexibilidad y otras medidas</h3>
+<div class="pv-body">
 <dl class="pv-rows">
 <div><dt>Excedencia por cuidados</dt><dd>Hasta 3 años, los 2 primeros con reserva de puesto. Menores hasta 6 años o familiares dependientes hasta 2.º grado de consanguinidad o afinidad.</dd></div>
 <div><dt>Permiso cotizado no retribuido</dt><dd>32 días laborables en periodos de al menos 5 días, por causas justificadas.</dd></div>
@@ -485,7 +495,6 @@
 <div><dt>Compra de vacaciones</dt><dd>Hasta 5 días adicionales al año con cargo al salario.</dd></div>
 <div><dt>Excedencia personal no cotizada ni retribuida</dt><dd>De 1 a 3 meses con reserva de puesto o 6 meses sin reserva. Consulta los requisitos.</dd></div>
 </dl>
-</details>
 </div>
 </article>
 </div>
